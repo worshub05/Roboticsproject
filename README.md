@@ -124,3 +124,7 @@ See [LICENSE](LICENSE).
 Full results of the final experiments: [results/experiments_final.md](results/experiments_final.md)
 
 Demo video (1 min): [media/autonomous_driving_demo.mp4](media/autonomous_driving_demo.mp4)
+
+## Camera fault demo
+
+[Camera noise fault: detection and safe stop](media/camera_fault_noise.mp4)
